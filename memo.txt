@@ -1,0 +1,5 @@
+conda create -n py310my python=3.10
+
+conda activate py310my => 가상 환경으로 접속
+
+pip install -r requirements.txt => 일단 여기까지 한다.
